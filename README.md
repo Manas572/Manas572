@@ -1,18 +1,91 @@
-# 💫 About Me:
-🎓 B.Tech CSE student at IIIT Bhopal (2028)<br>🔭 I build full-stack and backend systems with Django, FastAPI, React and PostgreSQL<br>🤖 Exploring AI workflows: RAG, pgvector, Gemini and Groq APIs<br>👨‍💻 Web Development Lead at Spark, our college technical club<br>🧩 1,400+ DSA problems solved | Codeforces Specialist (1445) | LeetCode max 1835<br>💬 Ask me about backend development, WebSockets, RAG and competitive programming<br>📫 Reach me at manaskumar20056@gmail.com<br>
+# Hey, I'm Manas Kumar
 
+### B.Tech CSE Student @ IIIT Bhopal | Full-Stack & Backend Developer | Competitive Programmer
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manas-kumar-512523326) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:manaskumar20056@gmail.com) 
+[Portfolio](https://portfolio-two-zeta-nh4yycy6wc.vercel.app/) · [GitHub](https://github.com/Manas572) · [LinkedIn](https://linkedin.com/in/manas-kumar-512523326)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=plastic&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=plastic&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Manas572&theme=nightowl&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Manas572&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Manas572&theme=nightowl&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![Profile views](https://komarev.com/ghpvc/?username=Manas572&label=Profile%20views&color=0e75b6&style=flat)
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FManas572&query=%24.public_repos&label=Public%20repos&logo=github&logoColor=white&color=181717)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Manas572&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+I'm a Computer Science student at **IIIT Bhopal** who builds full-stack and backend systems, and adds LLM features where they're useful.
+
+- **Web Development Lead** at Spark, our college technical club, leading a team of 3.
+- Interested in **backend engineering, real-time systems, RAG, and AI workflows**.
+- **Codeforces Specialist** (max 1445) with **1,400+ DSA problems** solved.
+- **Top 10** at Forge Hackathon and at the college internal round for Smart India Hackathon 2025.
+- More about me: **[my portfolio](https://portfolio-two-zeta-nh4yycy6wc.vercel.app/)**.
+
+---
+
+## Featured Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **[Next Hire](https://job-sphere-delta.vercel.app/)** | Recruitment and interview-prep platform with a resume builder and a 3-phase AI interview engine. | [Frontend](https://github.com/Manas572/JobSphere) · [Backend](https://github.com/Manas572/Next-Hire-Backend) · [Live Demo](https://job-sphere-delta.vercel.app/) |
+| **[CodeSphere](https://codesphere-murex.vercel.app/)** | Competitive programming platform with real-time coding battles, a Python execution visualizer, and AI coaching. | [Frontend](https://github.com/Manas572/CodeSphere-Frontend) · [Backend](https://github.com/Manas572/CodeSphere-Backend) · [Live Demo](https://codesphere-murex.vercel.app/) |
+| **[CodeLens](https://codelens-swart.vercel.app/)** | GitHub repository RAG platform for codebase Q&A and context-aware Pull Request analysis. | [Frontend](https://github.com/Manas572/CodeLensFrontend) · [Backend](https://github.com/Manas572/CodeLens) · [Live Demo](https://codelens-swart.vercel.app/) |
+
+[Explore all repositories](https://github.com/Manas572?tab=repositories)
+
+---
+
+## Languages, Frameworks & Tools
+
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=c,cpp,python,js,html,css)
+
+### Web Development & Databases
+
+![Web development and databases](https://skillicons.dev/icons?i=react,tailwind,django,fastapi,postgres,redis)
+
+### AI / ML & Data
+
+![Machine learning](https://skillicons.dev/icons?i=sklearn)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+### Developer Tools & Platforms
+
+![Developer tools](https://skillicons.dev/icons?i=git,github,linux,arch,docker,postman,vercel)
+
+---
+
+## GitHub Analytics
+
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Manas572&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true)
+![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manas572&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
+
+### Contribution Streak
+
+![GitHub contribution streak](https://streak-stats.demolab.com?user=Manas572&theme=tokyonight&hide_border=true)
+
+### Contribution Activity Graph
+
+![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Manas572&theme=tokyo-night&hide_border=true&area=true)
+
+### Contribution & Commit Overview
+
+![Contribution and commit overview](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Manas572&theme=tokyonight)
+
+---
+
+## Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manas-kumar-512523326)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaskumar20056@gmail.com)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/joyoy_20)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/manaskumar10)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/manaskumar24)
+[![AtCoder](https://img.shields.io/badge/AtCoder-222222?style=for-the-badge)](https://atcoder.jp/users/joyboy20)
+[![Codolio](https://img.shields.io/badge/Codolio-F97316?style=for-the-badge)](https://codolio.com/profile/manas2007)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-two-zeta-nh4yycy6wc.vercel.app/)
+
+---
+
+*Thanks for stopping by!*
