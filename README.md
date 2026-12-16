@@ -58,16 +58,12 @@ I'm a Computer Science student at **IIIT Bhopal** who builds full-stack and back
 
 ## GitHub Analytics
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Manas572&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true)
+![GitHub statistics](https://github-readme-stats.vercel.app/api?username=Manas572&show_icons=true&theme=tokyonight&hide_border=true)
 ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Manas572&layout=compact&langs_count=8&theme=tokyonight&hide_border=true)
 
 ### Contribution Streak
 
 ![GitHub contribution streak](https://streak-stats.demolab.com?user=Manas572&theme=tokyonight&hide_border=true)
-
-### Contribution Activity Graph
-
-![GitHub contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Manas572&theme=tokyo-night&hide_border=true&area=true)
 
 ### Contribution & Commit Overview
 
